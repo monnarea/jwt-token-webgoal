@@ -1,4 +1,4 @@
-## 6. Asymmetric JWTs (`RS256` & JWKS / Key Injection) `[00:17:15]`
+## Try it out…​ (JWT with JKU version)
 
 ## Root cause
 When using asymmetric signing (`RS256`), a server that trusts attacker-controlled key material (such as a `jku` URL or injected key) or fails to properly validate the key source allows an attacker to sign a JWT with their own key pair and pass verification.

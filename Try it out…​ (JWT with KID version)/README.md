@@ -1,4 +1,4 @@
-## 7. JWT Header Injection (`kid` / Base64 Manipulation) 
+## Try it out…​ (JWT with KID version)
 
 ## Root cause
 The server uses a user-controlled JWT header parameter (such as `kid`) or unvalidated header/payload fields when looking up the verification key or processing the token, enabling header manipulation to control key selection or bypass validation.
