@@ -11,7 +11,7 @@ The original token the app issued, decoded: admin is "false" and user is "Tom".
 
 ![screenshot of sunmit success](../images/img-15.png)
 
-## Why your payload works
+## Why my payload works
 
 Saving the JWT into `jwt.txt` and cracking the HMAC secret with `john` recovers the weak secret . Using that secret to re-sign a modified token—setting `username` to `WebGoat` and updating `exp` (`expiration`) so the token is not expired—produces a valid signature accepted by the server.
 ![screenshot of recover secret](../images/img-19.png)
